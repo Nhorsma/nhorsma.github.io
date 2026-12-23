@@ -29,13 +29,13 @@ _Mr. Sushi_ is a casual game about fullfilling sushi orders from a conveyor belt
 _Mr. Sushi_ was made with Sarah Miller, see her work at [smillerworks.github.io/porto](https://smillerworks.github.io/porto/).
 
 
-### Ten Gallon Tussle
+### Alchemy Abridged
 ![TenGallonTussle](nhorsma.github.io/TenGallonTustleTitle_small.png "Ten Gallon Tussle Logo")
 ![TenGallonTussle](nhorsma.github.io/TenGallonGame.png "Ten Gallon Tussle Game")
 
-_Ten Gallon Tussle_ is a top-down shooter where the player must escape a bar full of dastardly desparadoes by reaching the the door across the room. All shots are one-hit kills, so be fast on your feet or you'll be left for the buzzards.
+_Alchemy Abridged_ is a game jam game I made for the 2026 Wannabe Manisha game jam on itch.io. It's about transmuting random elements into new materials to appease the egyptian god of magic, Thoth. It was made in a week using Unity, all code and art (that isn't an obvious rip from google images) was made by me with no AI tools.
 
-_Ten Gallon Tussle_ was made with Chase Randalow, you can contact him at **chase.randalow@gmail.com**.
+you can see more about _Alchemy Abridged_ on its itch.io page here [https://stan-bush.itch.io/alchemy-abridged]
 
 
 
