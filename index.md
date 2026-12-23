@@ -30,8 +30,8 @@ _Mr. Sushi_ was made with Sarah Miller, see her work at [smillerworks.github.io/
 
 
 ### Alchemy Abridged
-![TenGallonTussle](nhorsma.github.io/TenGallonTustleTitle_small.png "Ten Gallon Tussle Logo")
-![TenGallonTussle](nhorsma.github.io/TenGallonGame.png "Ten Gallon Tussle Game")
+![AlchemyAbridged](Alchemy-game-1.png "Main gameplay screen")
+![AlchemyAbridged](Alchemy-game-2.png "A funny screen from the tutorial")
 
 _Alchemy Abridged_ is a game jam game I made for the 2026 Wannabe Manisha game jam on itch.io. It's about transmuting random elements into new materials to appease the egyptian god of magic, Thoth. It was made in a week using Unity, all code and art (that isn't an obvious rip from google images) was made by me with no AI tools.
 
