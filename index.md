@@ -44,7 +44,7 @@ I also have experience with 3D modeling in Maya, I have made most of the models 
 
 ### Schwer Models
 
-These are some of the models I produced for the project _Schwer_, which include the game's NPC's, a Firey Fox emerging from a campfire, and the buildings used in the main level.
+These are some of the models I produced for the project _Schwer_, which include the game's NPC's and the buildings used in the main level.
 ![Schwer1](NPCs_Final.png "NPCs")
 ![Schwer2](Detachment Screenshot 2.png "fox")
 ![Schwer3](SchwerBuildings_screenshot.png "buildings")
