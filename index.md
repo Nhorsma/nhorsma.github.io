@@ -1,8 +1,8 @@
 ## Who am I?
 
-I am a senior at Kennesaw State University persuing a bachelors in Computer Game Design & Development and a minor in Computer Science. I have a passion for making video games and exploring how games engage their players and create a fun experience. My primary experience in game design is in Unity, I also have experience in 3D modeling in Maya and Blender and UI design for applications.
+I am a graduate of Kennesaw State University with a bachelors in Computer Game Design & Development and a minor in Computer Science. I have a passion for making video games and exploring how games engage their players and create a fun experience. My primary experience in game design is in Unity, I also have experience in 3D modeling in Blender, UI design, and Godot 4.
 
-Below are some of my more notable video game and 3D modeling projects I have worked on in my time at Kennesaw and during my professional career. If any of these games peak your interest, feel free to contact me at **nichorsma@gmail.com** and I can provide an executable for you to try for yourself.
+Below are some of my projects I have worked on in my time at Kennesaw. If any of these games peak your interest, feel free to contact me at **nichorsma@gmail.com** and I can answer any questions about them or myself.
 
 ## My Games
 
@@ -14,7 +14,7 @@ Below are some of my more notable video game and 3D modeling projects I have wor
 ![DeadEngines](deadengines_screenshot2.png)
 ![DeadEngines](deadengines_screenshot3.png)
 
-_Dead Engines_ is my senior capstone project expected to be complete by May of 2021. _Dead Engines_ is a post-apocolyptic strategy game where the player controls a group of settlers who have taken shelter inside of a massive, ancient robot. The player must assign the settlers to collect resources, combat enemy raiders, and re-build the inside of the robot to re-activate it.
+_Dead Engines_ was my senior capstone project expected to be complete by May of 2021. _Dead Engines_ is a post-apocolyptic strategy game where the player controls a group of settlers who have taken shelter inside of a massive, ancient robot. The player must assign the settlers to collect resources, combat enemy raiders, and re-build the inside of the robot to re-activate it.
 
 The game is divided into two phases, the first phase the player must control individual units to collect metal and electronics to build upgrades and repair the robot. The second phase starts when the robot is reactivated and is controlled by the player. You can control individual units, collect resources, fight enemies, rebuild the robot's interior and take control of the robot.
 
