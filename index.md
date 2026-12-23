@@ -14,7 +14,7 @@ Below are some of my projects I have worked on in my time at Kennesaw. If any of
 ![DeadEngines](deadengines_screenshot2.png)
 ![DeadEngines](deadengines_screenshot3.png)
 
-_Dead Engines_ was my senior capstone project expected to be complete by May of 2021. _Dead Engines_ is a post-apocolyptic strategy game where the player controls a group of settlers who have taken shelter inside of a massive, ancient robot. The player must assign the settlers to collect resources, combat enemy raiders, and re-build the inside of the robot to re-activate it.
+_Dead Engines_ was my senior capstone project complete by May of 2021. _Dead Engines_ is a post-apocolyptic strategy game where the player controls a group of settlers who have taken shelter inside of a massive, ancient robot. The player must assign the settlers to collect resources, combat enemy raiders, and re-build the inside of the robot to re-activate it.
 
 The game is divided into two phases, the first phase the player must control individual units to collect metal and electronics to build upgrades and repair the robot. The second phase starts when the robot is reactivated and is controlled by the player. You can control individual units, collect resources, fight enemies, rebuild the robot's interior and take control of the robot.
 
