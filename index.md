@@ -35,7 +35,7 @@ _Mr. Sushi_ was made with Sarah Miller, see her work at [smillerworks.github.io/
 
 _Alchemy Abridged_ is a game jam game I made for the 2026 Wannabe Manisha game jam on itch.io. It's about transmuting random elements into new materials to appease the egyptian god of magic, Thoth. It was made in a week using Unity, all code and art (that isn't an obvious rip from google images) was made by me with no AI tools.
 
-you can see more about _Alchemy Abridged_ on its itch.io page here [https://stan-bush.itch.io/alchemy-abridged]
+you can see more about _Alchemy Abridged_ on its itch.io page here [https://stan-bush.itch.io/alchemy-abridged](https://stan-bush.itch.io/alchemy-abridged)
 
 
 
